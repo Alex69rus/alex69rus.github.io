@@ -1,6 +1,10 @@
+---
+title: Aleksei Kukharev
+---
+
 # Aleksei Kukharev
 
-**AI Engineering & Software Architecture | Technical Leadership**
+### AI Engineering & Software Architecture · Technical Leadership
 
 I’m an AI Engineer at Rapyd in Dubai with 9+ years of software engineering experience. I build production AI systems for payments and have led teams delivering cloud-native platforms with Python, C#/.NET, and Kubernetes.
 
