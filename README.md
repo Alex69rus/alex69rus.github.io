@@ -1,7 +1,3 @@
----
-title: Aleksei Kukharev
----
-
 # Aleksei Kukharev
 
 ### AI Engineering & Software Architecture · Technical Leadership
